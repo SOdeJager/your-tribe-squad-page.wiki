@@ -1,3 +1,5 @@
+
+![IMG_9180](https://github.com/SOdeJager/your-tribe-squad-page/assets/144009669/12bfdca7-3a44-4351-a6fd-6b6c6b66926b)
 Welcome to the your-tribe-squad-page wiki!
 Eerst hebben we geschetst. Het idee is om een soort music pagina te maken met een playlist. Elk persoon uit de squad staat met een foto op de pagina, via een linkje word je naar hun visite kaartje gebracht als je erop klikt. 
 De tweede stap was het bedenken hoe we de html gaan bouwen. 
