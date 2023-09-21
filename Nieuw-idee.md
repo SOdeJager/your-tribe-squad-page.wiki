@@ -1,0 +1,1 @@
+We waren aan het werken aan onze squad page toen we ineens op een ander idee kwamen. Ons eerste idee was om een ‘playlist’ te maken. En dan is elke foto een album cover. Maar we bedachten dat het er mooier en meer als een playlist uit zou zien als we echte album covers zouden gebruiken. Daarom hebben we aan onze squad gevraagd of ze hun favoriete liedje/album wilde sturen. 
