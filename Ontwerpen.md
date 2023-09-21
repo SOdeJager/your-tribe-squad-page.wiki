@@ -1,0 +1,2 @@
+We hadden alle drie wat schetsen gemaakt en ideeën bedacht. Uit eindelijk kwamen we op een idee wat later te moeilijk bleek te zijn. Toen hebben we gekozen voor het maken Van een page die eruit ziet als een music platform. Het idee was om een 1D (onze Squad) playlist te maken, en dan elk 'liedje' zou dan de foto van een persoon uit onze squad zijn en door op de foto te klikken zou je naar diegene hun visitekaartje gaan (via een link).
+Een kleur die ons meteen gepast leek was paars. 
